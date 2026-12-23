@@ -1,4 +1,4 @@
-# Seven coding-agent harnesses on an open-weights model: results on SWE-rebench (Qwen3.5-35B-A3B)
+# Seven coding-agent harnesses and Qwen3.5-35B-A3B - results on SWE-rebench 
 
 We ran seven publicly available coding-agent harnesses ([mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent),
 [OpenHands](https://github.com/OpenHands/software-agent-sdk), [SWE-agent](https://github.com/SWE-agent/SWE-agent),
@@ -6,34 +6,30 @@ We ran seven publicly available coding-agent harnesses ([mini-swe-agent](https:/
 [opencode](https://github.com/anomalyco/opencode) and [pi](https://github.com/earendil-works/pi)) on one open-weights
 model, Qwen3.5-35B-A3B, each with its default prompt and tools and the same model settings, limits and scorer. On
 20 SWE-rebench tasks × 3 seeds, pass@1 ranged from 27% to 40% with no two harnesses
-distinguishable, while median effort differed 1.9× in model calls and 3.4× in input tokens; on
+distinguishable, while median effort differed 1.9× in model calls and 3.4× in input tokens.
+
+In another experiment of
 108 tasks with one seed, mini-swe-agent, OpenHands and SWE-agent resolved 36.1%–42.6%,
 again not distinguishable.
 
 ## Setup
-
 | | |
 |---|---|
-| Model | [Qwen3.5-35B-A3B](https://huggingface.co/Qwen/Qwen3.5-35B-A3B) (35B total, about 3B active parameters), revision `2508b2437e382c605eb0fc52b83f5545960f6b4a`, thinking on |
+| Model | [Qwen3.5-35B-A3B](https://huggingface.co/Qwen/Qwen3.5-35B-A3B) (35B total, about 3B active parameters) with thinking on |
 | Serving | vLLM 0.35.0 on 2× H100; temperature 1.0, top_p 0.95, top_k 20; context window 262,144 tokens; native tool calling |
 | Tasks | Test split of [SWE-rebench](https://arxiv.org/abs/2505.20411) ([`nebius/SWE-rebench-leaderboard`](https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard)): all tasks created on or after 2026-03-01, at most 3 per repository, in a seeded random order of repositories (109 tasks). The 20 tasks are the first 20 in that order (one per repository, `data/tasks.csv`); the 108 are all but one whose reference patch fails in its own environment (`data/tasks_108.csv`) |
 | Seeds | 3 runs per task and harness on the 20 tasks, 1 on the 108; no sampling seed set |
 | Harness versions | mini-swe-agent 2.4.6; OpenHands software-agent-sdk commit 43376f1 with [OpenHands/benchmarks](https://github.com/OpenHands/benchmarks) commit 07f0e16; SWE-agent commit 3ea751c; Codex CLI 0.179.0; FreeHand 0.1.6; opencode 1.19.6; pi 1.10.0 |
-| Stops | 250 model calls or 90 minutes per run |
-| Scoring | SWE-rebench's evaluator ([`SWE-rebench/SWE-bench-fork`](https://github.com/SWE-rebench/SWE-bench-fork), commit e4907b7) with each task's Docker image; resolved = all hidden FAIL_TO_PASS and PASS_TO_PASS tests pass |
+| Limits | 250 model calls or 90 minutes per run |
+| Evaluation | SWE-rebench's evaluator ([`SWE-rebench/SWE-bench-fork`](https://github.com/SWE-rebench/SWE-bench-fork), commit e4907b7) with each task's Docker image; resolved = all hidden FAIL_TO_PASS and PASS_TO_PASS tests pass |
 
 Each harness received the problem statement verbatim inside a SWE-bench-style instruction (mini-swe-agent, OpenHands
 and SWE-agent: their own SWE-bench templates; the four CLI harnesses: one shared template).
-
-Not comparable to the [SWE-rebench leaderboard](https://swe-rebench.com), which uses a different task window, scaffold
-and protocol.
 
 ## Results (20 tasks × 3 seeds)
 
 ![pass@1 with 95% CI and median model calls for seven harnesses](figures/results.svg)
 
-mini-swe-agent, OpenHands and SWE-agent ran in an earlier batch; per-seed numbers are in Run details. The order is not
-a ranking.
 
 | Harness | pass@1 [95% CI] | pass@3 | Non-empty patch | Cap stops (turns / time) | Median model calls | Median input tokens | Median output tokens | Median final context |
 |---|---|---|---|---|---|---|---|---|
@@ -46,9 +42,10 @@ a ranking.
 | pi | 32% [17%, 48%] | 50% | 100% | 2 / 2 | 112 | 4.9M | 26k | 82k |
 
 - **pass@1**: mean over tasks of the share of seeds that resolved the task; 95% CI by percentile bootstrap over tasks
-  (100,000 resamples). **pass@3**: share of tasks resolved in at least one seed.
-- **Cap stops**: runs stopped by the call or time limit. **Model calls** include auxiliary calls. **Input tokens** sum
-  prompt tokens over calls; **output tokens** include reasoning; **final context** is the last call's size.
+  (100,000 resamples).
+- **pass@3**: share of tasks resolved in at least one seed.
+- **Cap stops**: runs stopped by the call or time limit. **Model calls** include auxiliary calls.
+- **Input tokens** sum prompt tokens over calls; **output tokens** include reasoning; **final context** is the last call's size.
 
 ᵃ Earlier batch; see Run details.
 
