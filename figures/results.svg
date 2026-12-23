@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="362" viewBox="0 0 870 362" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="Seven agent harnesses on Qwen3.5-35B-A3B, 20 tasks x 3 seeds: pass@1 with 95% CI, and median model calls per run. Earlier batch first, then later batch, alphabetical within each; not a ranking.">
+<rect width="870" height="362" fill="#ffffff"/>
+<line x1="8" x2="862" y1="167.0" y2="167.0" stroke="#c2c2c2" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="8" y="79.5" font-size="13" fill="#191919">mini-swe-agent ᵃ</text>
+<text x="8" y="113.5" font-size="13" fill="#191919">OpenHands ᵃ</text>
+<text x="8" y="147.5" font-size="13" fill="#191919">SWE-agent ᵃ</text>
+<text x="8" y="195.5" font-size="13" fill="#191919">Codex CLI</text>
+<text x="8" y="229.5" font-size="13" fill="#191919">FreeHand</text>
+<text x="8" y="263.5" font-size="13" fill="#191919">opencode</text>
+<text x="8" y="297.5" font-size="13" fill="#191919">pi</text>
+<text x="122.0" y="24" font-size="13" font-weight="600" fill="#191919">Resolve rate (pass@1) with 95% CI</text>
+<line x1="122.0" x2="122.0" y1="48" y2="310" stroke="#e7e7e7" stroke-width="1"/>
+<text x="122.0" y="328" font-size="11.5" fill="#666666" text-anchor="middle">0%</text>
+<line x1="176.3" x2="176.3" y1="48" y2="310" stroke="#e7e7e7" stroke-width="1"/>
+<text x="176.3" y="328" font-size="11.5" fill="#666666" text-anchor="middle">10%</text>
+<line x1="230.7" x2="230.7" y1="48" y2="310" stroke="#e7e7e7" stroke-width="1"/>
+<text x="230.7" y="328" font-size="11.5" fill="#666666" text-anchor="middle">20%</text>
+<line x1="285.0" x2="285.0" y1="48" y2="310" stroke="#e7e7e7" stroke-width="1"/>
+<text x="285.0" y="328" font-size="11.5" fill="#666666" text-anchor="middle">30%</text>
+<line x1="339.3" x2="339.3" y1="48" y2="310" stroke="#e7e7e7" stroke-width="1"/>
+<text x="339.3" y="328" font-size="11.5" fill="#666666" text-anchor="middle">40%</text>
+<line x1="393.7" x2="393.7" y1="48" y2="310" stroke="#e7e7e7" stroke-width="1"/>
+<text x="393.7" y="328" font-size="11.5" fill="#666666" text-anchor="middle">50%</text>
+<line x1="448.0" x2="448.0" y1="48" y2="310" stroke="#e7e7e7" stroke-width="1"/>
+<text x="448.0" y="328" font-size="11.5" fill="#666666" text-anchor="middle">60%</text>
+<line x1="122.0" x2="122.0" y1="48" y2="310" stroke="#c2c2c2" stroke-width="1"/>
+<g><title>mini-swe-agent: pass@1 28%, 95% CI 15% to 43% (17/60 runs)</title><line x1="203.5" x2="357.4" y1="75.0" y2="75.0" stroke="#84b9f3" stroke-width="3" stroke-linecap="round"/><circle cx="275.9" cy="75.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/></g>
+<text x="365.4" y="79.0" font-size="12" fill="#191919">28%</text>
+<g><title>OpenHands: pass@1 33%, 95% CI 15% to 53% (20/60 runs)</title><line x1="203.5" x2="411.8" y1="109.0" y2="109.0" stroke="#84b9f3" stroke-width="3" stroke-linecap="round"/><circle cx="303.1" cy="109.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/></g>
+<text x="419.8" y="113.0" font-size="12" fill="#191919">33%</text>
+<g><title>SWE-agent: pass@1 40%, 95% CI 22% to 58% (24/60 runs)</title><line x1="239.7" x2="438.9" y1="143.0" y2="143.0" stroke="#84b9f3" stroke-width="3" stroke-linecap="round"/><circle cx="339.3" cy="143.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/></g>
+<text x="446.9" y="147.0" font-size="12" fill="#191919">40%</text>
+<g><title>Codex CLI: pass@1 33%, 95% CI 17% to 50% (20/60 runs)</title><line x1="212.6" x2="393.7" y1="191.0" y2="191.0" stroke="#84b9f3" stroke-width="3" stroke-linecap="round"/><circle cx="303.1" cy="191.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/></g>
+<text x="401.7" y="195.0" font-size="12" fill="#191919">33%</text>
+<g><title>FreeHand: pass@1 33%, 95% CI 18% to 50% (20/60 runs)</title><line x1="221.6" x2="393.7" y1="225.0" y2="225.0" stroke="#84b9f3" stroke-width="3" stroke-linecap="round"/><circle cx="303.1" cy="225.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/></g>
+<text x="401.7" y="229.0" font-size="12" fill="#191919">33%</text>
+<g><title>opencode: pass@1 27%, 95% CI 13% to 40% (16/60 runs)</title><line x1="194.4" x2="339.3" y1="259.0" y2="259.0" stroke="#84b9f3" stroke-width="3" stroke-linecap="round"/><circle cx="266.9" cy="259.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/></g>
+<text x="347.3" y="263.0" font-size="12" fill="#191919">27%</text>
+<g><title>pi: pass@1 32%, 95% CI 17% to 48% (19/60 runs)</title><line x1="212.6" x2="384.6" y1="293.0" y2="293.0" stroke="#84b9f3" stroke-width="3" stroke-linecap="round"/><circle cx="294.1" cy="293.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/></g>
+<text x="392.6" y="297.0" font-size="12" fill="#191919">32%</text>
+<text x="504.0" y="24" font-size="13" font-weight="600" fill="#191919">Median model calls per run</text>
+<line x1="504.0" x2="504.0" y1="48" y2="310" stroke="#e7e7e7" stroke-width="1"/>
+<text x="504.0" y="328" font-size="11.5" fill="#666666" text-anchor="middle">0</text>
+<line x1="612.7" x2="612.7" y1="48" y2="310" stroke="#e7e7e7" stroke-width="1"/>
+<text x="612.7" y="328" font-size="11.5" fill="#666666" text-anchor="middle">50</text>
+<line x1="721.3" x2="721.3" y1="48" y2="310" stroke="#e7e7e7" stroke-width="1"/>
+<text x="721.3" y="328" font-size="11.5" fill="#666666" text-anchor="middle">100</text>
+<line x1="830.0" x2="830.0" y1="48" y2="310" stroke="#e7e7e7" stroke-width="1"/>
+<text x="830.0" y="328" font-size="11.5" fill="#666666" text-anchor="middle">150</text>
+<line x1="504.0" x2="504.0" y1="48" y2="310" stroke="#c2c2c2" stroke-width="1"/>
+<g><title>mini-swe-agent: median 75 model calls per run (56 runs with logged calls)</title><path d="M504.0,68.0 h157.9 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-157.9 z" fill="#257de0"/></g>
+<text x="671.9" y="79.0" font-size="12" fill="#191919">75</text>
+<g><title>OpenHands: median 104 model calls per run (59 runs with logged calls)</title><path d="M504.0,102.0 h222.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-222.0 z" fill="#257de0"/></g>
+<text x="736.0" y="113.0" font-size="12" fill="#191919">104</text>
+<g><title>SWE-agent: median 134 model calls per run (51 runs with logged calls)</title><path d="M504.0,136.0 h287.2 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-287.2 z" fill="#257de0"/></g>
+<text x="801.2" y="147.0" font-size="12" fill="#191919">134</text>
+<g><title>Codex CLI: median 131 model calls per run (60 runs with logged calls)</title><path d="M504.0,184.0 h280.7 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-280.7 z" fill="#257de0"/></g>
+<text x="794.7" y="195.0" font-size="12" fill="#191919">131</text>
+<g><title>FreeHand: median 141 model calls per run (60 runs with logged calls)</title><path d="M504.0,218.0 h302.4 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-302.4 z" fill="#257de0"/></g>
+<text x="816.4" y="229.0" font-size="12" fill="#191919">141</text>
+<g><title>opencode: median 115 model calls per run (60 runs with logged calls)</title><path d="M504.0,252.0 h245.9 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-245.9 z" fill="#257de0"/></g>
+<text x="759.9" y="263.0" font-size="12" fill="#191919">115</text>
+<g><title>pi: median 112 model calls per run (60 runs with logged calls)</title><path d="M504.0,286.0 h238.3 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-238.3 z" fill="#257de0"/></g>
+<text x="752.3" y="297.0" font-size="12" fill="#191919">112</text>
+<text x="8" y="354" font-size="11.5" fill="#666666">20 SWE-rebench tasks × 3 seeds per harness. ᵃ earlier batch (see Run details). Order is not a ranking. CI: bootstrap over tasks.</text>
+</svg>

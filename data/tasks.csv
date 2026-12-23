@@ -1,0 +1,21 @@
+instance_id,repo,created_at,base_commit
+graphistry__pygraphistry-1107_interface,graphistry/pygraphistry,2026-04-08 23:33:51,38d8507564fd38971fbe16d603d8226892d2e8fc
+line__line-bot-sdk-python-981_interface,line/line-bot-sdk-python,2026-04-01 07:44:57,f0d222be1a25553005bff35c2ace82424a683fd9
+itsdnns__docsight-437,itsDNNS/docsight,2026-05-06 09:32:16,f478c6eeded6e97b3b1dafc55108522b6c693c3b
+pycqa__isort-2491,PyCQA/isort,2026-03-12 21:21:11,ae91dadf34951e316d5a81ffe7ac086952f1da65
+pallets__click-3239,pallets/click,2026-03-02 07:53:49,60cad4ad6583bf885c62d6f4597f3555d1ee1a0f
+spack__spack-52244,spack/spack,2026-04-13 07:36:02,7c0cc38fac11438c402984215349d4ce6caeaf3c
+zauberzeug__nicegui-5914,zauberzeug/nicegui,2026-03-26 14:10:41,b6c2d3dd191acb488427e8eae6ab2c868b547636
+beever-ai__beever-atlas-102,Beever-AI/beever-atlas,2026-04-29 16:56:35,f5e3777b2b441909b558a27b9ac24a6940268a5f
+apache__iceberg-python-3295,apache/iceberg-python,2026-04-28 22:03:47,b67b7241690e05413f3cfea69287f897b0b2410e
+hkuds__openharness-217,HKUDS/OpenHarness,2026-04-30 00:28:27,1bcdc62a50db14c2f0bf5dbee05b2bdc369dffb3
+python-scim__scim2-models-139_interface,python-scim/scim2-models,2026-04-03 08:06:17,88991b8781aa17362b4a6b549120bd03c3d88a14
+unit8co__darts-3065,unit8co/darts,2026-04-10 23:06:13,6bfda77e4afc9c123740ab6cc52ca39a7ab92d84
+psd-tools__psd-tools-593,psd-tools/psd-tools,2026-03-17 11:04:07,b185d66beb9055b567106e0b90d6d786c62e27b4
+pipecat-ai__pipecat-4283,pipecat-ai/pipecat,2026-04-13 22:11:49,a8660aabfe3316b31f36d7c94559012069455f1f
+aallan__vera-662_interface,aallan/vera,2026-05-12 08:07:53,01281f9c2a0a42e28209a28b956d8e9b308cc10c
+pypa__build-1027,pypa/build,2026-04-10 18:48:38,27b67b2db1807f2547af670e4d14401a6605bf3b
+cs-si__eodag-2176,CS-SI/eodag,2026-05-11 10:01:25,a058e6c2c7fb082c80bc5015e495dade6c87ae1b
+containers__ramalama-2487,containers/ramalama,2026-03-05 10:57:45,e0e961e651c8112b56d9b0d097050a4539075b69
+genericmappingtools__pygmt-4463,GenericMappingTools/pygmt,2026-03-21 08:51:06,babdfb5d56099ec124c978154cff29c010ce5517
+pennylaneai__pennylane-9298,PennyLaneAI/pennylane,2026-04-13 19:33:03,4c31d796dcaa6f6ef96cc46b311f9171ea26102e
